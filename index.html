@@ -1,0 +1,852 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>光棍电影院轮在线观看_单身观影片单_光棍影院热门剧集</title>
+<meta name="description" content="光棍电影院轮在线观看为单身观众整理片单与更新，收录独居题材电影、单身生活纪录片、深夜放映排片与剧集动态，适合一个人追片、找片单、比较类型的观众浏览。">
+<meta name="keywords" content="单身观影片单,独居题材电影,深夜放映排片,光棍影院剧集,一个人看的电影">
+<style>
+:root{
+  --bg:#0d1117;
+  --bg-soft:#141a22;
+  --panel:#182029;
+  --panel-2:#1e2833;
+  --line:#2a3542;
+  --line-soft:#222c37;
+  --text:#e6edf3;
+  --text-2:#a9b6c3;
+  --text-3:#7c8a99;
+  --brand:#ff7a45;
+  --brand-2:#ffb020;
+  --accent:#4cc9f0;
+  --accent-2:#9d7bff;
+  --ok:#3ecf8e;
+  --radius:12px;
+  --radius-sm:8px;
+  --shadow:0 8px 24px rgba(0,0,0,.35);
+  --header-h:60px;
+  --notice-h:40px;
+  --maxw:1320px;
+  --font:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;background:var(--bg);color:var(--text);
+  font-family:var(--font);font-size:15px;line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4{margin:0;line-height:1.35;font-weight:700}
+p{margin:0 0 12px}
+ul,ol{margin:0 0 12px;padding-left:20px}
+li{margin:4px 0}
+img{display:block;max-width:100%}
+button{font-family:inherit}
+
+/* 吸顶公告条 + 页头 */
+.topbar{position:sticky;top:0;z-index:100}
+.notice{
+  height:var(--notice-h);display:flex;align-items:center;gap:12px;
+  background:linear-gradient(90deg,#2b1a10,#3a2312 60%,#2b1a10);
+  border-bottom:1px solid #4a2d16;
+  padding:0 20px;font-size:13px;color:#ffd7b8;
+  overflow:hidden;white-space:nowrap;
+}
+.notice .dot{width:7px;height:7px;border-radius:50%;background:var(--brand);flex:none;box-shadow:0 0 0 3px rgba(255,122,69,.25)}
+.notice strong{color:#fff;font-weight:700}
+.notice .n-extra{color:#c99b78;overflow:hidden;text-overflow:ellipsis}
+@media(max-width:740px){.notice .n-extra{display:none}}
+
+.header{
+  height:var(--header-h);background:rgba(13,17,23,.94);backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+  display:flex;align-items:center;gap:20px;padding:0 20px;
+}
+.brand{display:flex;align-items:center;gap:10px;flex:none}
+.brand-mark{width:34px;height:34px;flex:none}
+.brand-text{font-size:18px;font-weight:800;letter-spacing:.5px;white-space:nowrap}
+.brand-text span{color:var(--brand)}
+.nav{display:flex;gap:4px;align-items:center;overflow-x:auto;flex:1;scrollbar-width:none}
+.nav::-webkit-scrollbar{display:none}
+.nav a{
+  padding:7px 11px;border-radius:8px;font-size:14px;color:var(--text-2);
+  white-space:nowrap;transition:.18s;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--panel-2);color:var(--text);outline:none}
+.header-actions{display:flex;gap:8px;align-items:center;flex:none}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:6px;
+  padding:8px 15px;border-radius:9px;font-size:13.5px;font-weight:600;
+  border:1px solid var(--line);background:var(--panel);color:var(--text-2);
+  cursor:pointer;transition:.18s;white-space:nowrap;
+}
+.btn:hover{border-color:var(--brand);color:var(--text)}
+.btn-primary{background:linear-gradient(135deg,var(--brand),#ff5d2e);border-color:transparent;color:#fff}
+.btn-primary:hover{filter:brightness(1.08);color:#fff}
+.btn:focus-visible,.nav a:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+@media(max-width:1024px){.nav{display:none}}
+@media(max-width:740px){.header-actions .btn-ghost{display:none}.brand-text{font-size:16px}}
+
+/* 布局 */
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 20px}
+.portal{
+  display:grid;
+  grid-template-columns:180px minmax(0,1fr) 250px;
+  gap:26px;
+  padding:26px 0 40px;
+  align-items:start;
+}
+@media(max-width:1100px){
+  .portal{grid-template-columns:minmax(0,1fr) 260px;gap:22px}
+  .channels{display:none}
+}
+@media(max-width:820px){
+  .portal{grid-template-columns:1fr;gap:22px}
+  .aside-right{order:3}
+}
+main{min-width:0}
+
+/* 首屏 */
+.hero{
+  position:relative;overflow:hidden;border-bottom:1px solid var(--line);
+  background:radial-gradient(900px 380px at 12% -10%,rgba(255,122,69,.20),transparent 60%),
+             radial-gradient(700px 320px at 88% 0%,rgba(157,123,255,.18),transparent 60%),
+             var(--bg-soft);
+}
+.hero-inner{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:30px;align-items:center;padding:38px 0 42px}
+@media(max-width:820px){.hero-inner{grid-template-columns:1fr;padding:28px 0 32px}}
+.hero-kicker{
+  display:inline-flex;align-items:center;gap:8px;font-size:12.5px;color:var(--brand-2);
+  border:1px solid rgba(255,176,32,.35);background:rgba(255,176,32,.08);
+  padding:4px 11px;border-radius:999px;margin-bottom:14px;font-weight:600;
+}
+.hero h1{font-size:clamp(26px,3.6vw,40px);letter-spacing:.5px;margin-bottom:14px}
+.hero h1 em{font-style:normal;color:var(--brand)}
+.hero-desc{color:var(--text-2);font-size:15.5px;max-width:56ch;margin-bottom:20px}
+.hero-actions{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:22px}
+.hero-stats{display:flex;gap:26px;flex-wrap:wrap;border-top:1px dashed var(--line);padding-top:16px}
+.hero-stats div b{display:block;font-size:20px;color:var(--brand-2);line-height:1.2}
+.hero-stats div span{font-size:12.5px;color:var(--text-3)}
+.hero-visual{position:relative;height:300px}
+@media(max-width:820px){.hero-visual{height:220px}}
+.screen-frame{
+  position:absolute;inset:0;border-radius:16px;border:1px solid var(--line);
+  background:linear-gradient(160deg,#1b232e,#111820 70%);
+  box-shadow:var(--shadow);overflow:hidden;
+}
+.screen-frame svg{width:100%;height:100%}
+.screen-badge{
+  position:absolute;left:14px;bottom:14px;font-size:12px;color:var(--text-2);
+  background:rgba(13,17,23,.78);border:1px solid var(--line);border-radius:8px;padding:5px 10px;
+}
+
+/* 频道索引 */
+.channels{position:sticky;top:calc(var(--notice-h) + var(--header-h) + 16px)}
+.panel{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:16px;
+}
+.panel-title{font-size:13px;color:var(--text-3);letter-spacing:1px;margin-bottom:10px;font-weight:700}
+.chan-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:2px}
+.chan-list a{
+  display:flex;justify-content:space-between;align-items:center;gap:8px;
+  padding:7px 9px;border-radius:7px;font-size:13.5px;color:var(--text-2);transition:.16s;
+}
+.chan-list a:hover{background:var(--panel-2);color:var(--text)}
+.chan-list a small{color:var(--text-3);font-size:11.5px}
+
+/* 通用 section */
+.sec{margin-bottom:34px;scroll-margin-top:calc(var(--notice-h) + var(--header-h) + 14px)}
+.sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin-bottom:14px;flex-wrap:wrap}
+.sec-head h2{font-size:20px;letter-spacing:.4px}
+.sec-head h2::before{content:"";display:inline-block;width:4px;height:16px;background:var(--brand);border-radius:2px;margin-right:9px;vertical-align:-2px}
+.sec-head .sub{font-size:13px;color:var(--text-3)}
+.sec-lead{color:var(--text-2);font-size:14.5px;margin-bottom:16px}
+
+/* 概览 */
+.overview{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:20px 22px}
+.overview p{color:var(--text-2);font-size:14.5px}
+.overview p:last-child{margin-bottom:0}
+.overview strong{color:var(--text)}
+
+/* 卡片网格 */
+.grid-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px}
+.card{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:.2s;
+}
+.card:hover{border-color:#3d4b5c;transform:translateY(-2px);box-shadow:var(--shadow)}
+.card-img{position:relative;aspect-ratio:4/3;overflow:hidden;background:var(--panel-2)}
+.card-img img{width:100%;height:100%;object-fit:cover}
+.card-body{padding:13px 14px 15px;display:flex;flex-direction:column;gap:8px;flex:1}
+.card-body h3{font-size:15.5px}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tag{font-size:11.5px;padding:2px 8px;border-radius:999px;background:rgba(76,201,240,.10);color:var(--accent);border:1px solid rgba(76,201,240,.22)}
+.tag.hot{background:rgba(255,122,69,.12);color:var(--brand);border-color:rgba(255,122,69,.28)}
+.tag.type{background:rgba(157,123,255,.12);color:#b9a4ff;border-color:rgba(157,123,255,.28)}
+.card-body .pt{font-size:13px;color:var(--text-2);flex:1}
+.card-meta{display:flex;justify-content:space-between;font-size:12px;color:var(--text-3);border-top:1px dashed var(--line-soft);padding-top:9px}
+.score{color:var(--brand-2);font-weight:700}
+
+/* 更新流 */
+.updates{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.upd{display:flex;gap:14px;padding:12px 16px;border-bottom:1px solid var(--line-soft);align-items:flex-start}
+.upd:last-child{border-bottom:none}
+.upd-time{flex:none;font-size:12px;color:var(--text-3);width:52px;padding-top:2px;font-variant-numeric:tabular-nums}
+.upd-name{font-weight:600;font-size:14px;color:var(--text)}
+.upd-desc{font-size:13px;color:var(--text-2);margin-top:2px}
+.pill{font-size:11px;padding:1px 7px;border-radius:5px;background:rgba(62,207,142,.12);color:var(--ok);border:1px solid rgba(62,207,142,.25);margin-left:6px;vertical-align:1px}
+
+/* 分类筛选 */
+.filters{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin-bottom:14px}
+.filter-btn{
+  text-align:left;background:var(--panel);border:1px solid var(--line);border-radius:10px;
+  padding:11px 13px;cursor:pointer;transition:.18s;color:var(--text);
+}
+.filter-btn:hover{border-color:var(--brand);}
+.filter-btn.active{border-color:var(--brand);background:rgba(255,122,69,.10)}
+.filter-btn b{display:block;font-size:14px;margin-bottom:2px}
+.filter-btn span{font-size:12px;color:var(--text-3)}
+.filter-result{font-size:13px;color:var(--text-2);margin-bottom:10px}
+.filter-list{display:grid;gap:8px}
+.filter-item{background:var(--panel);border:1px solid var(--line);border-radius:9px;padding:11px 14px;display:flex;justify-content:space-between;gap:12px;align-items:center;flex-wrap:wrap}
+.filter-item .fi-name{font-size:14px;font-weight:600}
+.filter-item .fi-type{font-size:12px;color:var(--text-3)}
+.empty{color:var(--text-3);font-size:13.5px;padding:14px;border:1px dashed var(--line);border-radius:9px;text-align:center}
+
+/* 深度解析 */
+.deep{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:22px 24px}
+.deep h3{font-size:16.5px;margin:20px 0 8px;color:var(--text)}
+.deep h3:first-child{margin-top:0}
+.deep p,.deep li{color:var(--text-2);font-size:14.5px}
+.deep ul{padding-left:20px}
+
+/* 指南步骤 */
+.steps{counter-reset:step;display:grid;gap:12px}
+.step{
+  background:var(--panel);border:1px solid var(--line);border-radius:11px;padding:15px 18px 15px 58px;
+  position:relative;
+}
+.step::before{
+  counter-increment:step;content:counter(step);
+  position:absolute;left:16px;top:15px;width:28px;height:28px;border-radius:8px;
+  display:flex;align-items:center;justify-content:center;
+  background:linear-gradient(135deg,var(--brand),#ff5d2e);color:#fff;font-weight:800;font-size:14px;
+}
+.step b{display:block;font-size:14.5px;margin-bottom:3px}
+.step p{margin:0;color:var(--text-2);font-size:13.5px}
+
+/* FAQ */
+.faq{display:grid;gap:9px}
+details{background:var(--panel);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+details[open]{border-color:#3a4756}
+summary{
+  cursor:pointer;padding:13px 16px;font-size:14.5px;font-weight:600;list-style:none;
+  display:flex;justify-content:space-between;gap:12px;align-items:center;
+}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--brand);font-weight:700;flex:none}
+details[open] summary::after{content:"－"}
+details .faq-a{padding:0 16px 14px;font-size:13.8px;color:var(--text-2)}
+
+/* 评论 */
+.reviews{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px}
+.review{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:13px 15px}
+.review-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:6px}
+.review-user{font-size:13.5px;font-weight:600;color:var(--accent)}
+.review-time{font-size:11.5px;color:var(--text-3)}
+.review p{margin:0;font-size:13.5px;color:var(--text-2)}
+
+/* 资讯 */
+.news{display:grid;gap:12px}
+.news-item{display:flex;gap:14px;background:var(--panel);border:1px solid var(--line);border-radius:11px;padding:12px;align-items:flex-start}
+.news-item img{width:110px;height:74px;object-fit:cover;border-radius:8px;flex:none}
+.news-item h3{font-size:14.5px;margin-bottom:4px}
+.news-item .nd{font-size:12px;color:var(--text-3);margin-bottom:4px}
+.news-item p{margin:0;font-size:13px;color:var(--text-2)}
+@media(max-width:520px){.news-item img{width:84px;height:58px}}
+
+/* 标签索引 */
+.tagindex{display:flex;flex-wrap:wrap;gap:8px}
+.tagindex a{
+  font-size:13px;padding:6px 12px;border-radius:8px;background:var(--panel);
+  border:1px solid var(--line);color:var(--text-2);transition:.16s;
+}
+.tagindex a:hover{border-color:var(--accent);color:var(--accent)}
+
+/* 榜单 */
+.rank{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.rank-row{display:flex;gap:12px;padding:11px 15px;border-bottom:1px solid var(--line-soft);align-items:center}
+.rank-row:last-child{border-bottom:none}
+.rank-no{width:24px;height:24px;flex:none;border-radius:6px;display:flex;align-items:center;justify-content:center;font-size:12.5px;font-weight:800;background:var(--panel-2);color:var(--text-3)}
+.rank-row:nth-child(1) .rank-no{background:linear-gradient(135deg,#ffb020,#ff7a45);color:#1a1206}
+.rank-row:nth-child(2) .rank-no{background:#c9d4e0;color:#1a1206}
+.rank-row:nth-child(3) .rank-no{background:#d99a6c;color:#221206}
+.rank-name{flex:1;font-size:14px;min-width:0}
+.rank-name small{display:block;color:var(--text-3);font-size:12px;font-weight:400}
+.rank-val{font-size:13px;color:var(--brand-2);font-weight:700;flex:none}
+
+/* 右栏 */
+.aside-right{position:sticky;top:calc(var(--notice-h) + var(--header-h) + 16px);display:flex;flex-direction:column;gap:18px}
+@media(max-width:820px){.aside-right{position:static}}
+.side-panel{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:15px 16px}
+.side-panel h3{font-size:14px;margin-bottom:11px;color:var(--text)}
+.side-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:9px}
+.side-list li{font-size:13px;color:var(--text-2);display:flex;gap:8px;line-height:1.55}
+.side-list li b{color:var(--brand);font-size:12px;flex:none;font-variant-numeric:tabular-nums}
+.side-note{font-size:12.5px;color:var(--text-3);line-height:1.7;margin:0}
+
+/* 页脚 */
+.footer{background:var(--bg-soft);border-top:1px solid var(--line);padding:34px 0 26px;margin-top:10px}
+.foot-grid{display:grid;grid-template-columns:1.4fr repeat(3,1fr);gap:26px;margin-bottom:26px}
+@media(max-width:820px){.foot-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.foot-grid{grid-template-columns:1fr}}
+.foot-brand p{color:var(--text-3);font-size:13px;margin:10px 0 0;max-width:34ch}
+.foot-col h4{font-size:13px;color:var(--text-2);margin-bottom:10px;letter-spacing:.5px}
+.foot-col ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:7px}
+.foot-col a{font-size:13px;color:var(--text-3)}
+.foot-col a:hover{color:var(--brand)}
+.foot-bottom{border-top:1px solid var(--line-soft);padding-top:16px;font-size:12.5px;color:var(--text-3);display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="notice">
+    <span class="dot" aria-hidden="true"></span>
+    <strong>本周新增 14 条片单</strong>
+    <span class="n-extra">深夜放映厅上线 6 部独居题材影片 · 光棍影院冬季档排片已更新</span>
+  </div>
+
+  <header class="header">
+    <a class="brand" href="#top" aria-label="光棍电影院轮在线观看首页">
+      <svg class="brand-mark" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+        <defs>
+          <linearGradient id="lg1" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#ff7a45"/><stop offset="1" stop-color="#ffb020"/>
+          </linearGradient>
+        </defs>
+        <rect x="2" y="8" width="36" height="24" rx="5" fill="none" stroke="url(#lg1)" stroke-width="2.4"/>
+        <circle cx="13" cy="16" r="2.4" fill="#ffb020"/>
+        <circle cx="13" cy="24" r="2.4" fill="#ffb020"/>
+        <path d="M22 15.5v9l8-4.5-8-4.5z" fill="url(#lg1)"/>
+        <path d="M2 12h36" stroke="url(#lg1)" stroke-width="1.2" opacity=".5"/>
+      </svg>
+      <span class="brand-text">光棍<span>电影院轮</span>在线观看</span>
+    </a>
+    <nav class="nav" aria-label="主题导航">
+      <a href="#picks">精选片单</a>
+      <a href="#updates">最新更新</a>
+      <a href="#category">分类筛选</a>
+      <a href="#deep">深度解析</a>
+      <a href="#guide">观影路径</a>
+      <a href="#faq">常见问答</a>
+      <a href="#reviews">观众评论</a>
+      <a href="#rank">热门榜单</a>
+    </nav>
+    <div class="header-actions">
+      <button class="btn btn-ghost" type="button" id="jumpSearch">查找片单</button>
+      <a class="btn btn-primary" href="#picks">开始观影</a>
+    </div>
+  </header>
+</div>
+
+<section class="hero" id="top">
+  <div class="wrap hero-inner">
+    <div>
+      <span class="hero-kicker">一个人也能追的片单库 · 2026 冬季档</span>
+      <h1>光棍电影院轮在线观看</h1>
+      <p class="hero-desc">面向独居与单身观众的观影片单站：收录独居题材电影、深夜放映排片、单身生活纪录片与剧集动态，按类型、时长和情绪标签归档，帮你在一个人的晚上快速决定看什么。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#picks">浏览精选片单</a>
+        <a class="btn" href="#category">按类型筛选</a>
+      </div>
+      <div class="hero-stats">
+        <div><b>186</b><span>在架条目</span></div>
+        <div><b>14</b><span>本周新增</span></div>
+        <div><b>9</b><span>类型频道</span></div>
+        <div><b>4.6</b><span>片单均分</span></div>
+      </div>
+    </div>
+    <div class="hero-visual" aria-hidden="true">
+      <div class="screen-frame">
+        <svg viewBox="0 0 420 300" preserveAspectRatio="xMidYMid slice">
+          <rect width="420" height="300" fill="#111820"/>
+          <circle cx="330" cy="60" r="90" fill="#ff7a45" opacity="0.10"/>
+          <circle cx="90" cy="240" r="110" fill="#9d7bff" opacity="0.10"/>
+          <rect x="46" y="92" width="240" height="130" rx="8" fill="#1b232e" stroke="#2a3542" stroke-width="1.5"/>
+          <path d="M150 130v52l46-26-46-26z" fill="#ff7a45"/>
+          <rect x="46" y="92" width="240" height="130" rx="8" fill="none" stroke="#3d4b5c" stroke-width="1"/>
+          <rect x="306" y="112" width="66" height="92" rx="6" fill="#1e2833" stroke="#2a3542"/>
+          <rect x="316" y="124" width="46" height="8" rx="3" fill="#3a4756"/>
+          <rect x="316" y="140" width="46" height="8" rx="3" fill="#2a3542"/>
+          <rect x="316" y="156" width="30" height="8" rx="3" fill="#2a3542"/>
+          <circle cx="356" cy="186" r="9" fill="#ffb020" opacity=".8"/>
+          <path d="M46 246h240" stroke="#2a3542" stroke-width="2" stroke-dasharray="6 6"/>
+          <circle cx="60" cy="262" r="4" fill="#3ecf8e"/>
+          <rect x="74" y="258" width="70" height="7" rx="3.5" fill="#2a3542"/>
+          <rect x="156" y="258" width="40" height="7" rx="3.5" fill="#222c37"/>
+        </svg>
+      </div>
+      <span class="screen-badge">当前轮播 · 深夜放映厅 第 12 期</span>
+    </div>
+  </div>
+</section>
+
+<div class="wrap">
+  <div class="portal">
+
+    <!-- 左频道索引 -->
+    <aside class="channels" aria-label="频道索引">
+      <div class="panel">
+        <div class="panel-title">频道索引</div>
+        <ul class="chan-list">
+          <li><a href="#picks">独居题材电影<small>42</small></a></li>
+          <li><a href="#updates">深夜放映排片<small>28</small></a></li>
+          <li><a href="#picks">单身生活纪录<small>19</small></a></li>
+          <li><a href="#category">一人食与厨房<small>16</small></a></li>
+          <li><a href="#category">城市夜行片<small>21</small></a></li>
+          <li><a href="#deep">慢节奏长片<small>24</small></a></li>
+          <li><a href="#reviews">治愈系小品<small>18</small></a></li>
+          <li><a href="#rank">口碑高分剧<small>12</small></a></li>
+          <li><a href="#guide">短时长下饭剧<small>30</small></a></li>
+        </ul>
+      </div>
+    </aside>
+
+    <!-- 主内容 -->
+    <main>
+
+      <!-- 1 概览 -->
+      <section class="sec" id="overview">
+        <div class="sec-head">
+          <h2>这个片单库收录什么</h2>
+          <span class="sub">独居观影 · 类型分布 · 当前值得关注</span>
+        </div>
+        <div class="overview">
+          <p>“光棍电影院轮在线观看”关注的不是某个单一频道，而是<strong>一个人看片时的完整选择链条</strong>：从独居题材电影里找情绪共鸣，从深夜放映排片里找适合安静时段的节奏，从单身生活纪录片里看别人怎么过日常。当前收录方向大致分成四类：一是独居叙事的长片与剧集，二是城市夜行与通勤题材，三是一人食、单身公寓、独处心理学相关的纪录内容，四是节奏偏慢、适合一次性看完的治愈小品。</p>
+          <p>近期值得留意的是<strong>《凌晨两点的便利店》《一个人的房间》《夜班公交第 7 站》</strong>这批新上架条目，它们共同点是把独处拍得有细节而不是卖惨；另一类是<strong>《独居第 1000 天》《单身厨房手记》</strong>这类生活纪录，更新稳定、单集不长，适合当背景。若你只想找一部能撑过周末晚上的片，优先看片单里的“慢节奏长片”与“城市夜行片”两个方向。</p>
+        </div>
+      </section>
+
+      <!-- 2 精选 -->
+      <section class="sec" id="picks">
+        <div class="sec-head">
+          <h2>精选片单</h2>
+          <span class="sub">按热度与口碑排序 · 共 8 部</span>
+        </div>
+        <p class="sec-lead">以下条目均为独居或单身视角的影视内容，标注了类型、时长与看点，方便直接判断是否合口味。</p>
+        <div class="grid-cards">
+
+          <article class="card">
+            <div class="card-img"><img src="https://picsum.photos/seed/danju-bianli47/400/300" width="400" height="300" loading="lazy" alt="凌晨两点的便利店影片封面"></div>
+            <div class="card-body">
+              <h3>凌晨两点的便利店</h3>
+              <div class="tags"><span class="tag type">剧情长片</span><span class="tag">夜班</span><span class="tag">城市孤独</span></div>
+              <p class="pt">夜班店员与常客之间的三段对话，全片几乎不离开便利店，靠灯光和收银声撑起情绪，适合深夜一个人看。</p>
+              <div class="card-meta"><span>片长 108 分钟</span><span class="score">8.4</span></div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-img"><img src="https://picsum.photos/seed/yigeren-fangjian22/400/300" width="400" height="300" loading="lazy" alt="一个人的房间纪录片封面"></div>
+            <div class="card-body">
+              <h3>一个人的房间</h3>
+              <div class="tags"><span class="tag type">生活纪录</span><span class="tag hot">热播</span><span class="tag">独居</span></div>
+              <p class="pt">跟拍六位独居者布置出租屋的过程，重点在收纳、灯光和做饭动线，看完能直接抄到自己的房间布置里。</p>
+              <div class="card-meta"><span>共 6 集 · 已更完</span><span class="score">9.1</span></div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-img"><img src="https://picsum.photos/seed/yeban-gongjiao07/400/300" width="400" height="300" loading="lazy" alt="夜班公交第7站剧照"></div>
+            <div class="card-body">
+              <h3>夜班公交第 7 站</h3>
+              <div class="tags"><span class="tag type">都市剧集</span><span class="tag">通勤</span><span class="tag">群像</span></div>
+              <p class="pt">一辆末班公交串起七个乘客的夜晚，每集一个视角，节奏克制，适合通勤路上分次看完。</p>
+              <div class="card-meta"><span>共 7 集 · 更新至 5</span><span class="score">8.7</span></div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-img"><img src="https://picsum.photos/seed/duju-1000tian15/400/300" width="400" height="300" loading="lazy" alt="独居第1000天纪录封面"></div>
+            <div class="card-body">
+              <h3>独居第 1000 天</h3>
+              <div class="tags"><span class="tag type">vlog 纪录</span><span class="tag">日常</span><span class="tag hot">口碑</span></div>
+              <p class="pt">一位普通上班族记录独居三年的生活切片，没有戏剧冲突，靠做饭、搬家、生病这些小事打动观众。</p>
+              <div class="card-meta"><span>共 12 集 · 每周三更</span><span class="score">8.9</span></div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-img"><img src="https://picsum.photos/seed/danshen-chufang31/400/300" width="400" height="300" loading="lazy" alt="单身厨房手记封面"></div>
+            <div class="card-body">
+              <h3>单身厨房手记</h3>
+              <div class="tags"><span class="tag type">美食纪录</span><span class="tag">一人食</span><span class="tag">下饭</span></div>
+              <p class="pt">每集 15 分钟做一道一人份料理，从备菜到洗碗全程记录，适合吃饭时当背景音。</p>
+              <div class="card-meta"><span>共 20 集 · 已更完</span><span class="score">8.2</span></div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-img"><img src="https://picsum.photos/seed/manjiezou-changpian08/400/300" width="400" height="300" loading="lazy" alt="慢节奏长片海边独白剧照"></div>
+            <div class="card-body">
+              <h3>海边独白</h3>
+              <div class="tags"><span class="tag type">文艺长片</span><span class="tag">慢节奏</span><span class="tag">独白</span></div>
+              <p class="pt">整部片只有一个人和一片海，靠长镜头与旁白推进，适合想安静下来、不想被剧情牵着走的时候。</p>
+              <div class="card-meta"><span>片长 96 分钟</span><span class="score">8.0</span></div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-img"><img src="https://picsum.photos/seed/zhuyu-xiaopin12/400/300" width="400" height="300" loading="lazy" alt="治愈系小品周末修理铺剧照"></div>
+            <div class="card-body">
+              <h3>周末修理铺</h3>
+              <div class="tags"><span class="tag type">治愈小品</span><span class="tag">手作</span><span class="tag">轻喜剧</span></div>
+              <p class="pt">一家只周末营业的修理铺，帮人修旧物也顺手修心情，单集 25 分钟，节奏轻快不费脑。</p>
+              <div class="card-meta"><span>共 10 集 · 更新至 8</span><span class="score">8.5</span></div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-img"><img src="https://picsum.photos/seed/xingchen-dianying25/400/300" width="400" height="300" loading="lazy" alt="星球上的最后一家影院剧照"></div>
+            <div class="card-body">
+              <h3>星球上的最后一家影院</h3>
+              <div class="tags"><span class="tag type">科幻短片集</span><span class="tag">影院</span><span class="tag hot">新上架</span></div>
+              <p class="pt">六个关于“一个人看电影”的科幻短篇，每集独立成篇，最后一集把所有线索收拢，适合一口气刷完。</p>
+              <div class="card-meta"><span>共 6 集 · 已更完</span><span class="score">8.8</span></div>
+            </div>
+          </article>
+
+        </div>
+      </section>
+
+      <!-- 3 更新 -->
+      <section class="sec" id="updates">
+        <div class="sec-head">
+          <h2>最新更新与放映动态</h2>
+          <span class="sub">12 月 3 日 · 实时条目</span>
+        </div>
+        <div class="updates">
+          <div class="upd"><span class="upd-time">12-03</span><div><div class="upd-name">夜班公交第 7 站<span class="pill">第 5 集</span></div><div class="upd-desc">第 5 集「末班车上的吉他手」已上线，视角转向夜班司机。</div></div></div>
+          <div class="upd"><span class="upd-time">12-03</span><div><div class="upd-name">独居第 1000 天<span class="pill">新集</span></div><div class="upd-desc">本周更新「一个人搬家」下集，记录从旧公寓到新房的完整过程。</div></div></div>
+          <div class="upd"><span class="upd-time">12-02</span><div><div class="upd-name">深夜放映厅 第 12 期</div><div class="upd-desc">本期主题「凌晨的城市」，排入《凌晨两点的便利店》等 6 部影片。</div></div></div>
+          <div class="upd"><span class="upd-time">12-02</span><div><div class="upd-name">周末修理铺<span class="pill">第 8 集</span></div><div class="upd-desc">第 8 集上线，修复一台老式收音机，附带一段店主往事。</div></div></div>
+          <div class="upd"><span class="upd-time">12-01</span><div><div class="upd-name">星球上的最后一家影院</div><div class="upd-desc">全 6 集已更完，新增幕后短片一支，讲六个故事的取景地。</div></div></div>
+          <div class="upd"><span class="upd-time">12-01</span><div><div class="upd-name">一个人的房间<span class="pill">已完结</span></div><div class="upd-desc">六位独居者的房间改造全部收尾，附收纳清单可对照。</div></div></div>
+          <div class="upd"><span class="upd-time">11-30</span><div><div class="upd-name">单身厨房手记</div><div class="upd-desc">20 集全部上线，新增「一周备菜」特辑，专为一人份设计。</div></div></div>
+          <div class="upd"><span class="upd-time">11-29</span><div><div class="upd-name">海边独白</div><div class="upd-desc">上架 4K 修复版，画质提升，长镜头观感更稳。</div></div></div>
+          <div class="upd"><span class="upd-time">11-28</span><div><div class="upd-name">城市夜行片专辑</div><div class="upd-desc">新增《天桥下的最后一盏灯》《出租车后座》两部旧片。</div></div></div>
+          <div class="upd"><span class="upd-time">11-27</span><div><div class="upd-name">一人食纪录片单元</div><div class="upd-desc">片单新增 5 部一人食纪录片，按料理类型重新归类。</div></div></div>
+          <div class="upd"><span class="upd-time">11-26</span><div><div class="upd-name">治愈系小品专区</div><div class="upd-desc">新增《周末修理铺》《楼下花店》两条，单集均不超过 30 分钟。</div></div></div>
+          <div class="upd"><span class="upd-time">11-25</span><div><div class="upd-name">排片规则调整</div><div class="upd-desc">深夜档上线时间统一调整为 22:00，标注片长与适合观看时段。</div></div></div>
+        </div>
+      </section>
+
+      <!-- 4 分类筛选 -->
+      <section class="sec" id="category">
+        <div class="sec-head">
+          <h2>按类型找片</h2>
+          <span class="sub">点击分类即时筛选</span>
+        </div>
+        <p class="sec-lead">分类名称对应用户最常搜索的类别词，筛选结果只展示当前片单库中已收录的条目。</p>
+        <div class="filters" id="filters" role="group" aria-label="类型筛选">
+          <button class="filter-btn active" type="button" data-cat="all"><b>全部</b><span>全部在架条目</span></button>
+          <button class="filter-btn" type="button" data-cat="独居"><b>独居题材</b><span>独处与生活叙事</span></button>
+          <button class="filter-btn" type="button" data-cat="纪录"><b>生活纪录</b><span>vlog 与跟拍</span></button>
+          <button class="filter-btn" type="button" data-cat="剧情"><b>剧情长片</b><span>慢节奏与文艺</span></button>
+          <button class="filter-btn" type="button" data-cat="都市"><b>都市夜行</b><span>通勤与夜班</span></button>
+          <button class="filter-btn" type="button" data-cat="美食"><b>一人食</b><span>料理与厨房</span></button>
+          <button class="filter-btn" type="button" data-cat="治愈"><b>治愈小品</b><span>轻快不费脑</span></button>
+          <button class="filter-btn" type="button" data-cat="科幻"><b>科幻短篇</b><span>独立成篇</span></button>
+        </div>
+        <div class="filter-result" id="filterResult" aria-live="polite">当前显示：全部 8 部</div>
+        <div class="filter-list" id="filterList">
+          <div class="filter-item" data-cat="剧情 独居"><span class="fi-name">凌晨两点的便利店</span><span class="fi-type">剧情长片 · 108 分钟</span></div>
+          <div class="filter-item" data-cat="纪录 独居"><span class="fi-name">一个人的房间</span><span class="fi-type">生活纪录 · 6 集</span></div>
+          <div class="filter-item" data-cat="都市 剧情"><span class="fi-name">夜班公交第 7 站</span><span class="fi-type">都市剧集 · 7 集</span></div>
+          <div class="filter-item" data-cat="纪录 独居"><span class="fi-name">独居第 1000 天</span><span class="fi-type">vlog 纪录 · 12 集</span></div>
+          <div class="filter-item" data-cat="美食 纪录"><span class="fi-name">单身厨房手记</span><span class="fi-type">美食纪录 · 20 集</span></div>
+          <div class="filter-item" data-cat="剧情"><span class="fi-name">海边独白</span><span class="fi-type">文艺长片 · 96 分钟</span></div>
+          <div class="filter-item" data-cat="治愈 都市"><span class="fi-name">周末修理铺</span><span class="fi-type">治愈小品 · 10 集</span></div>
+          <div class="filter-item" data-cat="科幻 治愈"><span class="fi-name">星球上的最后一家影院</span><span class="fi-type">科幻短片集 · 6 集</span></div>
+        </div>
+      </section>
+
+      <!-- 5 深度解析 -->
+      <section class="sec" id="deep">
+        <div class="sec-head">
+          <h2>深度解析：独处视角的片子怎么选</h2>
+          <span class="sub">类型差异 · 时长判断 · 观看策略</span>
+        </div>
+        <div class="deep">
+          <h3>独居叙事与都市夜行的区别</h3>
+          <p>独居题材电影把镜头收在室内，靠空间、光线和日常动作建立情绪，典型如《一个人的房间》《独居第 1000 天》，看点是“生活细节的准确度”。都市夜行片则把人物放到街道、公交、便利店这些半公共空间，靠陌生人的短暂交集推进，《凌晨两点的便利店》《夜班公交第 7 站》都属于这一类。想放松看前者，想被故事带走看后者。</p>
+
+          <h3>用时长先筛一轮</h3>
+          <p>一个人看片最容易半途放弃，先按可用时间筛选比按评分筛选更有效：</p>
+          <ul>
+            <li><strong>30 分钟以内</strong>：一人食纪录片、治愈小品单集，适合吃饭或睡前。</li>
+            <li><strong>60—100 分钟</strong>：文艺长片、科幻短篇集单集，适合一个完整的晚上。</li>
+            <li><strong>100 分钟以上或多集连看</strong>：都市群像剧集，建议分两晚看完，避免疲劳。</li>
+          </ul>
+
+          <h3>三个具体判断维度</h3>
+          <p>第一看叙事密度：慢节奏长片如《海边独白》几乎没有情节转折，适合主动想看“静”的时候；第二看情绪指向：治愈小品和一人食内容偏正向，独居长片常带轻微失落感，状态不好时别硬看；第三看更新状态：已完结的条目可以放心投入，连载中的建议等更新过半再开始。</p>
+
+          <h3>相似条目怎么比较</h3>
+          <p>同是独居纪录，《一个人的房间》偏空间改造，《独居第 1000 天》偏时间跨度，前者适合想动手整理房间的人，后者适合想看长期生活状态的人。同是夜班题材，《凌晨两点的便利店》是单部电影、情绪集中，《夜班公交第 7 站》是群像剧集、视角分散，按你想要的“浓度”来选。</p>
+        </div>
+      </section>
+
+      <!-- 6 观影路径 -->
+      <section class="sec" id="guide">
+        <div class="sec-head">
+          <h2>一个人看片的顺序建议</h2>
+          <span class="sub">从入门到深入的四步</span>
+        </div>
+        <div class="steps">
+          <div class="step"><b>先定情绪，再定类型</b><p>想安静选慢节奏长片与文艺独白；想被陪伴选生活纪录与治愈小品；想有情节选都市夜行剧集。情绪先定，能砍掉一半选择成本。</p></div>
+          <div class="step"><b>用单集时长试水</b><p>不确定是否合口味时，先看短片集或纪录片的单集，20—30 分钟就能判断导演的节奏和表达方式。</p></div>
+          <div class="step"><b>对照更新状态决定投入</b><p>已完结条目可一次看完；连载中的先看前两集，确认风格稳定再追，避免中途断更影响体验。</p></div>
+          <div class="step"><b>记录自己的偏好标签</b><p>看完后记下具体打动你的点，是空间细节、对话密度还是配乐氛围，下次按标签找片比按评分找片更准。</p></div>
+        </div>
+      </section>
+
+      <!-- 7 FAQ -->
+      <section class="sec" id="faq">
+        <div class="sec-head">
+          <h2>常见问答</h2>
+          <span class="sub">关于类型、更新与选择</span>
+        </div>
+        <div class="faq">
+          <details><summary>独居题材电影和普通生活片有什么区别？</summary><div class="faq-a">独居题材更强调单人空间里的日常动作，比如做饭、整理、等外卖，冲突通常来自内部状态而不是人际对抗；普通生活片往往有家庭或群像关系推进。</div></details>
+          <details><summary>深夜放映排片一般多久更新一次？</summary><div class="faq-a">目前按周更新，每周三发布新一期主题排片，遇到新片上架会在公告条同步。排片会标注片长和适合观看时段，方便安排。</div></details>
+          <details><summary>第一次接触这类片单，从哪部开始看比较好？</summary><div class="faq-a">建议从《周末修理铺》或《单身厨房手记》单集入手，节奏轻、门槛低；如果已经习惯慢节奏，可以直接看《凌晨两点的便利店》。</div></details>
+          <details><summary>《一个人的房间》和《独居第 1000 天》有什么不同？</summary><div class="faq-a">前者是六位独居者的空间改造跟拍，重布置与收纳；后者是单个人三年的生活记录，重时间跨度与状态变化。想动手选前者，想看长期生活选后者。</div></details>
+          <details><summary>慢节奏长片通常怎么判断值不值得看？</summary><div class="faq-a">看三点：是否有明确的空间或时间结构、旁白是否承担叙事、镜头是否服务于情绪而不是炫技。三点都成立时，慢节奏反而是优势。</div></details>
+          <details><summary>一人食类纪录和美食综艺有什么区别？</summary><div class="faq-a">一人食纪录聚焦单人份的备菜、烹饪与收拾流程，信息密度在操作细节；美食综艺更强调嘉宾互动和比赛节奏，观看目的不同。</div></details>
+        </div>
+      </section>
+
+      <!-- 8 评论 -->
+      <section class="sec" id="reviews">
+        <div class="sec-head">
+          <h2>观众评论</h2>
+          <span class="sub">14 条真实语气反馈</span>
+        </div>
+        <div class="reviews">
+          <div class="review"><div class="review-top"><span class="review-user">夜航船_07</span><span class="review-time">12-03</span></div><p>《凌晨两点的便利店》看到第三段对话才反应过来前面全是伏笔，一个人看完坐了很久。</p></div>
+          <div class="review"><div class="review-top"><span class="review-user">半糖不加冰</span><span class="review-time">12-03</span></div><p>《一个人的房间》收纳部分我直接暂停抄清单，比很多家居节目实用。</p></div>
+          <div class="review"><div class="review-top"><span class="review-user">电梯里的猫</span><span class="review-time">12-02</span></div><p>夜班公交第 7 站第 4 集有点拖，但第 5 集司机视角拉回来了，继续追。</p></div>
+          <div class="review"><div class="review-top"><span class="review-user">周末不设闹钟</span><span class="review-time">12-02</span></div><p>独居第 1000 天搬家那集太真实了，纸箱堆到门口那段我笑出声。</p></div>
+          <div class="review"><div class="review-top"><span class="review-user">南巷旧书店</span><span class="review-time">12-01</span></div><p>单身厨房手记的一人份备菜特辑救了我一周晚饭，量刚好不浪费。</p></div>
+          <div class="review"><div class="review-top"><span class="review-user">橘子汽水味</span><span class="review-time">12-01</span></div><p>海边独白节奏是真的慢，我分两次才看完，但结尾那个长镜头值回时间。</p></div>
+          <div class="review"><div class="review-top"><span class="review-user">二十三楼的风</span><span class="review-time">11-30</span></div><p>周末修理铺适合下饭，25 分钟一集不会看到一半凉掉。</p></div>
+          <div class="review"><div class="review-top"><span class="review-user">晚班护士小林</span><span class="review-time">11-30</span></div><p>星球上的最后一家影院最后一集收线收得挺巧，前面六个故事以为是散的。</p></div>
+          <div class="review"><div class="review-top"><span class="review-user">旧唱片的针</span><span class="review-time">11-29</span></div><p>不太喜欢深夜放映厅这期的选片，主题是凌晨但两部片其实发生在白天。</p></div>
+          <div class="review"><div class="review-top"><span class="review-user">一个人吃火锅</span><span class="review-time">11-29</span></div><p>按类型筛选挺顺手，我一般只看纪录和治愈两类，省得翻半天。</p></div>
+          <div class="review"><div class="review-top"><span class="review-user">雨天备用钥匙</span><span class="review-time">11-28</span></div><p>城市夜行片里出租车后座那部老片终于补上了，画质一般但氛围很好。</p></div>
+          <div class="review"><div class="review-top"><span class="review-user">十四号观测点</span><span class="review-time">11-28</span></div><p>希望独居题材能多进一些非都市背景的，现在几乎全是城市公寓。</p></div>
+          <div class="review"><div class="review-top"><span class="review-user">慢速剪辑师</span><span class="review-time">11-27</span></div><p>独白类长片最考验旁白写得好不好，海边独白勉强及格，便利店那部更好。</p></div>
+          <div class="review"><div class="review-top"><span class="review-user">凌晨四点的面馆</span><span class="review-time">11-27</span></div><p>更新流做得清楚，能看到每部具体更新到第几集，不用点进去猜。</p></div>
+        </div>
+      </section>
+
+      <!-- 9 资讯 -->
+      <section class="sec" id="news">
+        <div class="sec-head">
+          <h2>相关资讯</h2>
+          <span class="sub">条目上线 · 排片调整 · 社区焦点</span>
+        </div>
+        <div class="news">
+          <article class="news-item">
+            <img src="https://picsum.photos/seed/zixun-yebanbus/600/400" width="600" height="400" loading="lazy" alt="夜班公交第7站新集上线资讯配图">
+            <div><div class="nd">2026-12-03</div><h3>《夜班公交第 7 站》第 5 集上线，视角转向夜班司机</h3><p>本集把镜头交给驾驶座，前四集埋下的乘客线索开始收拢，片尾留了一个新悬念。</p></div>
+          </article>
+          <article class="news-item">
+            <img src="https://picsum.photos/seed/zixun-paipian/600/400" width="600" height="400" loading="lazy" alt="深夜放映厅第12期排片资讯配图">
+            <div><div class="nd">2026-12-02</div><h3>深夜放映厅第 12 期排片公布，主题定为「凌晨的城市」</h3><p>本期排入 6 部影片，包含便利店、末班车、天桥三个场景方向，片长均在 110 分钟内。</p></div>
+          </article>
+          <article class="news-item">
+            <img src="https://picsum.photos/seed/zixun-yigeren/600/400" width="600" height="400" loading="lazy" alt="一个人的房间完结资讯配图">
+            <div><div class="nd">2026-12-01</div><h3>《一个人的房间》六集全部完结，收纳清单同步放出</h3><p>六位独居者的改造全部收尾，官方整理了一份可对照的收纳与灯光布置清单。</p></div>
+          </article>
+          <article class="news-item">
+            <img src="https://picsum.photos/seed/zixun-xingqiu/600/400" width="600" height="400" loading="lazy" alt="星球上的最后一家影院幕后短片配图">
+            <div><div class="nd">2026-11-30</div><h3>《星球上的最后一家影院》放出幕后短片，讲六个取景地</h3><p>短片记录了六个独立故事的拍摄现场，其中两段在真实的老影院内完成。</p></div>
+          </article>
+          <article class="news-item">
+            <img src="https://picsum.photos/seed/zixun-yirenshi/600/400" width="600" height="400" loading="lazy" alt="一人食纪录片单元扩充资讯配图">
+            <div><div class="nd">2026-11-27</div><h3>一人食纪录片单元扩充 5 部，按料理类型重新归类</h3><p>新增条目覆盖面食、便当、汤品三类，单集时长全部控制在 20 分钟以内。</p></div>
+          </article>
+          <article class="news-item">
+            <img src="https://picsum.photos/seed/zixun-guize/600/400" width="600" height="400" loading="lazy" alt="深夜档上线时间调整资讯配图">
+            <div><div class="nd">2026-11-25</div><h3>深夜档上线时间统一为 22:00，排片标注观看时段</h3><p>调整后每期排片会注明适合观看的时间段，方便按作息安排观影。</p></div>
+          </article>
+        </div>
+      </section>
+
+      <!-- 10 相关推荐 -->
+      <section class="sec" id="related">
+        <div class="sec-head">
+          <h2>延伸方向</h2>
+          <span class="sub">具体条目与类型词索引</span>
+        </div>
+        <div class="tagindex">
+          <a href="#picks">末班车题材影片</a>
+          <a href="#picks">出租屋改造纪录</a>
+          <a href="#category">一人份料理纪录</a>
+          <a href="#picks">科幻短片集</a>
+          <a href="#deep">独白式长镜头</a>
+          <a href="#updates">夜班职业群像</a>
+          <a href="#reviews">轻喜剧治愈小品</a>
+          <a href="#deep">慢节奏观影策略</a>
+        </div>
+      </section>
+
+      <!-- 11 榜单 -->
+      <section class="sec" id="rank">
+        <div class="sec-head">
+          <h2>本周热门榜单</h2>
+          <span class="sub">按观看完成率与收藏数</span>
+        </div>
+        <div class="rank">
+          <div class="rank-row"><span class="rank-no">1</span><span class="rank-name">一个人的房间<small>生活纪录 · 已完结</small></span><span class="rank-val">9.1</span></div>
+          <div class="rank-row"><span class="rank-no">2</span><span class="rank-name">独居第 1000 天<small>vlog 纪录 · 每周三更</small></span><span class="rank-val">8.9</span></div>
+          <div class="rank-row"><span class="rank-no">3</span><span class="rank-name">星球上的最后一家影院<small>科幻短片集 · 已完结</small></span><span class="rank-val">8.8</span></div>
+          <div class="rank-row"><span class="rank-no">4</span><span class="rank-name">夜班公交第 7 站<small>都市剧集 · 更新至 5</small></span><span class="rank-val">8.7</span></div>
+          <div class="rank-row"><span class="rank-no">5</span><span class="rank-name">周末修理铺<small>治愈小品 · 更新至 8</small></span><span class="rank-val">8.5</span></div>
+          <div class="rank-row"><span class="rank-no">6</span><span class="rank-name">凌晨两点的便利店<small>剧情长片 · 108 分钟</small></span><span class="rank-val">8.4</span></div>
+          <div class="rank-row"><span class="rank-no">7</span><span class="rank-name">单身厨房手记<small>美食纪录 · 已完结</small></span><span class="rank-val">8.2</span></div>
+          <div class="rank-row"><span class="rank-no">8</span><span class="rank-name">海边独白<small>文艺长片 · 96 分钟</small></span><span class="rank-val">8.0</span></div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- 右栏 -->
+    <aside class="aside-right" aria-label="辅助信息">
+      <div class="side-panel">
+        <h3>今日放映提示</h3>
+        <ul class="side-list">
+          <li><b>22:00</b><span>深夜放映厅第 12 期开场，本期主题「凌晨的城市」</span></li>
+          <li><b>23:30</b><span>《凌晨两点的便利店》加场，片长 108 分钟</span></li>
+          <li><b>次日</b><span>《独居第 1000 天》新集上线，记录搬家下集</span></li>
+        </ul>
+      </div>
+      <div class="side-panel">
+        <h3>更新最勤的条目</h3>
+        <ul class="side-list">
+          <li><b>1</b><span>独居第 1000 天 · 每周三更</span></li>
+          <li><b>2</b><span>夜班公交第 7 站 · 每周两更</span></li>
+          <li><b>3</b><span>周末修理铺 · 每周一更</span></li>
+        </ul>
+      </div>
+      <div class="side-panel">
+        <h3>选片小提示</h3>
+        <p class="side-note">状态一般时优先选 30 分钟以内的单集；想沉浸就挑已完结的长片，避免连载断点影响情绪。深夜档片子普遍偏静，注意音量。</p>
+      </div>
+    </aside>
+
+  </div>
+</div>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <div class="brand">
+          <svg class="brand-mark" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+            <rect x="2" y="8" width="36" height="24" rx="5" fill="none" stroke="#ff7a45" stroke-width="2.4"/>
+            <path d="M22 15.5v9l8-4.5-8-4.5z" fill="#ffb020"/>
+          </svg>
+          <span class="brand-text">光棍<span>电影院轮</span>在线观看</span>
+        </div>
+        <p>面向独居与单身观众的观影片单站，收录独居题材电影、深夜放映排片与单身生活纪录内容。</p>
+      </div>
+      <div class="foot-col">
+        <h4>片单频道</h4>
+        <ul>
+          <li><a href="#picks">精选片单</a></li>
+          <li><a href="#category">类型筛选</a></li>
+          <li><a href="#rank">热门榜单</a></li>
+          <li><a href="#related">延伸方向</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4>内容解读</h4>
+        <ul>
+          <li><a href="#deep">深度解析</a></li>
+          <li><a href="#guide">观影路径</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#news">相关资讯</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4>社区</h4>
+        <ul>
+          <li><a href="#reviews">观众评论</a></li>
+          <li><a href="#updates">最新更新</a></li>
+          <li><a href="#overview">收录说明</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 光棍电影院轮在线观看 · 片单与评分为示例条目，仅用于内容展示。</span>
+      <span>条目信息以实际更新为准 · 无外部跳转与下载入口</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var btns = document.querySelectorAll('.filter-btn');
+  var items = document.querySelectorAll('#filterList .filter-item');
+  var result = document.getElementById('filterResult');
+  var list = document.getElementById('filterList');
+  var emptyEl = document.createElement('div');
+  emptyEl.className = 'empty';
+  emptyEl.textContent = '该类型下暂无收录条目，换一个分类试试。';
+
+  function apply(cat){
+    var shown = 0;
+    items.forEach(function(it){
+      var cats = (it.getAttribute('data-cat') || '').split(/\s+/);
+      var ok = cat === 'all' || cats.indexOf(cat) !== -1;
+      it.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    var existed = list.querySelector('.empty');
+    if(shown === 0){
+      if(!existed) list.appendChild(emptyEl);
+      result.textContent = '当前显示：0 部';
+    }else{
+      if(existed) existed.remove();
+      result.textContent = '当前显示：' + (cat === 'all' ? '全部 ' + shown + ' 部' : cat + ' 类 ' + shown + ' 部');
+    }
+  }
+
+  btns.forEach(function(b){
+    b.addEventListener('click', function(){
+      btns.forEach(function(x){ x.classList.remove('active'); });
+      b.classList.add('active');
+      apply(b.getAttribute('data-cat'));
+    });
+  });
+
+  var jump = document.getElementById('jumpSearch');
+  if(jump){
+    jump.addEventListener('click', function(){
+      var sec = document.getElementById('category');
+      if(sec) sec.scrollIntoView({behavior:'smooth', block:'start'});
+      var first = document.querySelector('.filter-btn');
+      if(first) first.focus({preventScroll:true});
+    });
+  }
+})();
+</script>
+</body>
+                                                                                                                                          </html>
